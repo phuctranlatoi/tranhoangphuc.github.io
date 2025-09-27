@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="#intro">Giới thiệu bản thân</a>
+        <a href="#contact">Gửi thông tin và liên hệ</a>
+    </nav>
+    <div class="intro" id="intro">
+        <h1 style="color:#CAEDFF;">Giới thiệu bản thân</h1>
+        <img src="anh.png" alt="Ảnh đại diện của tôi" width="150" height="150" style="display:block; margin-left:auto; margin-right:auto;">
+        <h2 style="color:#D8B4F8;">Thông tin cơ bản</h2>
+        <ul>
+            <li>Tên: Trần Hoàng Phúc</li>
+            <li>Năm sinh: 2005</li>
+            <li>Chuyên ngành: Hệ thống Thông tin</li>
+        </ul>
+        <h2 style="color:#D8B4F8;">Sở thích</h2>
+        <h3 style="color:#FFC7EA;">Món ăn</h3>
+        <ol>
+            <li>Bún bò</li>
+            <li>Cháo lòng làn yêu em</li>
+            <li>Bánh cuốn</li>
+        </ol>
+        <h3 style="color:#FFC7EA;">Giải trí</h3>
+        <h4>Trò chơi</h4>
+        <ul>
+            <li>Cầu lông</li>
+            <li>Điền kinh</li>
+            <li>Bắn súng</li>
+        </ul>
+        <h4>Bài nhạc yêu thích</h4>
+        <ul>
+            <li>Rời xa_502 Ocean</li>
+            <li>Vì ngày trôi qua vụn vỡ_Giấy Gấp</li>
+            <li>Đêm thành phố_Lope Dope</li>
+        </ul>
+        <h2 style="color:#D8B4F8;">Mục tiêu của bản thân</h2>
+        <table>
+            <tr>
+                <th>Mục tiêu</th>
+                <th>Thời hạn</th>
+                <th>Hoàn thành</th>
+            </tr>
+            <tr>
+                <td>Trung bình điểm môn web đạt 9.5</td>
+                <td>31/01/2026</td>
+                <td><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td>Lấy vợ trước 26 tuổi</td>
+                <td>13/08/2031</td>
+                <td><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td>Thành tỷ phú công nghệ trước 80 tuổi :)))</td>
+                <td>13/08/2085</td>
+                <td><input type="checkbox"></td>
+            </tr>
+        </table>
+    </div>
+    <div class="contact" id="contact">
+        <h1 style="color:#CAEDFF;">Gửi thông tin và giao lưu cùng tôi</h1>
+        <form action="submit.php">
+            <label for="name">Họ và tên:</label>
+            <input type="text" id="name" name="name"><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"><br><br>
+            <label for="message">Tin nhắn:</label><br>
+            <textarea id="message" name="message" rows="4" cols="40"></textarea><br><br>
+            <label>Giới tính:</label><br>
+            <input type="radio" id="male" name="gender" value="Nam">
+            <label for="male">Nam</label>
+            <input type="radio" id="female" name="gender" value="Nữ">
+            <label for="female">Nữ</label><br><br>
+            <label>Sở thích:</label><br>
+            <input type="checkbox" id="badminton" name="hobby" value="Cầu lông">
+            <label for="badminton">Cầu lông</label>
+            <input type="checkbox" id="shooting" name="hobby" value="Bắn súng">
+            <label for="shooting">Bắn súng</label>
+            <input type="checkbox" id="Running" name="hobby" value="Điền kinh">
+            <label for="Running">Điền kinh</label><br><br>
+            <label for="major">Ngành:</label>
+            <select id="major" name="major">
+                <option>Khoa học Máy tính</option>
+                <option>Kỹ thuật Phần mềm</option>
+                <option>Hệ thống Thông tin</option>
+                <option>An toàn Thông tin</option>
+            </select><br><br>
+            <input type="submit" value="Gửi">
+        </form>
+    </div>
+    <footer>
+        <p>@2024 MSSV TranHoangPhuc</p>
+    </footer>
+</body>
+</html>

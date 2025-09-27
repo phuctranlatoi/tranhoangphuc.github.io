@@ -1,0 +1,58 @@
+.intro {
+    background-color: #F3FDE8;
+    padding: 15px;
+    min-height: 100px; /* Ensure background is visible */
+}
+
+.contact {
+    background-image: url("https://i.pinimg.com/1200x/98/44/1b/98441bc36da04a00d954d2b0f847fe0a.jpg");
+    background-repeat: repeat;
+    background-color: #f0f0f0; /* Fallback color */
+    text-align: center;
+    padding: 20px;
+}
+
+.contact form {
+    background-color: rgba(255, 255, 255, 0.8); /* Improve readability */
+    padding: 20px;
+    border-radius: 5px;
+    display: inline-block; /* Keep form centered */
+}
+
+h1, h2, h3, h4 {
+    font-size: 24px;
+    -webkit-text-stroke: 1px black;
+}
+
+table {
+    border-spacing: 7px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+}
+
+nav {
+    background-color: #d4f2f4;
+    color: #0b0848;
+    padding: 10px;
+}
+
+nav a {
+    color: #0b0848;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #d4f2f4;
+    color: #0b0848;
+    padding: 10px;
+    text-align: center;
+}
